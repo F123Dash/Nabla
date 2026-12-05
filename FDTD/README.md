@@ -3,6 +3,10 @@
 *Yee solvers in 1D, 2D and 3D, with a 3-D engine checked against cavity eigenfrequencies, a reflection-free reference run and Mie theory.*
 
 <p align="center">
+  <img src="results_outputs/fig3_grin.png" width="760" alt="Graded-index sphere illuminated by a 75 GHz plane wave: field intensity on the centre plane, with the focus near the rear surface">
+</p>
+
+<p align="center">
   <a href="#build-and-run">Build and run</a> •
   <a href="#validation-results">Validation results</a> •
   <a href="FDTD.pdf">Report (PDF)</a> •
@@ -100,6 +104,10 @@ outside the TFSF box, at 41 frequencies from 30 to 110 GHz (size parameter x = k
 The result is normalised to the incident intensity and compared with Mie theory (Bohren &
 Huffman). The Mie code was cross-checked against an independent scipy implementation
 (agreement to 3×10⁻⁶).
+
+<p align="center">
+  <img src="results_outputs/fig2_mie.png" width="560" alt="Scattering efficiency of a dielectric sphere, FDTD at three resolutions against Mie theory, and the relative error">
+</p>
 
 | Resolution | Δ | mean \|Q_FDTD/Q_Mie − 1\| | max |
 |---|---|---|---|

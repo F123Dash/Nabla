@@ -2,7 +2,8 @@
 import os, sys
 import numpy as np
 import pytest
-import torch
+
+torch = pytest.importorskip("torch")   # optional ml group: poetry install --with ml
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from solver import ns_solver as ns

@@ -61,6 +61,7 @@ __pycache__
 !/iSCAT/figures/*.png
 !/Supercontinuum/figures/*.png
 !/FDTD/results_outputs/*.png
+!/Turbulence-cnn/figures/*.png
 
 # Ising: top-level plots only (not old/ or scan_wolff/)
 !/Ising/plots/

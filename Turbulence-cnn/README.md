@@ -3,6 +3,10 @@
 *Physics-informed super-resolution of 2-D turbulence.*
 
 <p align="center">
+  <img src="figures/vorticity_forced_Re4000.png" width="760" alt="Vorticity of forced turbulence at unseen Re 4000: coarse 32x32 input, DNS, CNN reconstruction and the absolute error">
+</p>
+
+<p align="center">
   <a href="#quick-start">Quick start</a> •
   <a href="#results">Results</a> •
   <a href="Turbulence_CNN.pdf">Report (PDF)</a> •
@@ -51,6 +55,10 @@ Default settings (relative loss, no input noise, divergence-free projection, λ_
 | bicubic | 4.4% | 6.1% | 2.5% | 5.0% | 24.1% | 27.0% |
 | bilinear (input) | 8.0% | 10.2% | 6.8% | 10.5% | 28.9% | 32.9% |
 | nearest train | 95% | 101% | 99% | 105% | 101% | 104% |
+
+<p align="center">
+  <img src="figures/spectrum_forced_Re4000.png" width="560" alt="Mean energy spectrum of forced turbulence at Re 4000: DNS, CNN and baselines, with the coarse cut-off and a k^-3 reference">
+</p>
 
 Per Re (velocity / ω), the error grows smoothly with Re, including the extrapolation:
 

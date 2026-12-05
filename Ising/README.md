@@ -3,6 +3,10 @@
 *Monte Carlo finite-size scaling of the 2-D Ising model: CPU Metropolis, Wolff clusters and CUDA.*
 
 <p align="center">
+  <img src="plots/fss_scaling.png" width="760" alt="Finite-size scaling at the exact Tc: magnetisation and susceptibility against L with fitted and exact slopes, and reweighted Binder cumulant curves for L = 16 to 256">
+</p>
+
+<p align="center">
   <a href="#quick-start">Quick start</a> •
   <a href="#results">Results</a> •
   <a href="Ising.pdf">Report (PDF)</a> •
@@ -58,7 +62,7 @@ The scan's $\eta$ depends strongly on $T_c$: moving $T_c$ by its standard error 
 
 ### Figures
 
-Figures are written to `plots/`, which is git-ignored, so regenerate them locally:
+Figures are written to `plots/`; the top-level PNGs are committed:
 
 | File | Content | Made by |
 |---|---|---|

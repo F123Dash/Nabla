@@ -60,31 +60,35 @@ Each project folder has its own README with results, method, figures and run com
 <details>
 <summary><b>1. Ising Model</b>: phase transitions and critical phenomena</summary>
 
-Implementation of the 2D Ising Model for studying phase transitions and critical phenomena in statistical mechanics.
+- CPU Metropolis, Wolff cluster and CUDA Metropolis codes, each checked by `make check` against exact enumeration of all $2^{16}$ states of the 4×4 lattice
+- Finite-size scaling at the exact $T_c$ for $L = 16$–256, with block-bootstrap errors: $T_c = 2.26896 \pm 0.00041$ (0.5σ), $\beta/\nu = 0.1266 \pm 0.0016$ (1.0σ), $\gamma/\nu = 1.7477 \pm 0.0025$ (0.9σ)
+- The enumeration check found a Wolff bug ($e = -0.83$ instead of $-1.95$ at $T = 1.5$) that invalidated the earlier cluster data
 
-*Features:* Metropolis Monte Carlo algorithm · Wolff cluster algorithm · CUDA acceleration · data analysis utilities · visualization tools
-
-*Topics:* critical temperature · magnetization · susceptibility · phase transitions · finite-size effects
+*Topics:* critical temperature · critical exponents · finite-size scaling · single-histogram reweighting · autocorrelation and error analysis
 
 </details>
 
 <details>
 <summary><b>2. FDTD</b>: electromagnetic wave propagation</summary>
 
-Electromagnetic wave propagation simulations using the Finite Difference Time Domain method, with 1D, 2D and 3D solvers.
+- 1D, 2D and 3D Yee solvers in C++; the 3-D engine has a CPML boundary and a TF/SF plane-wave source (leakage $1.2\times10^{-15}$, round-off)
+- PEC cavity: eigenfrequencies match the discrete Yee dispersion to 0.06 ppm, and converge to the continuum at order 2.004–2.011
+- CPML worst-case error −95.6 dB against a reference run; dielectric sphere against Mie theory at 41 frequencies from 30 to 110 GHz, mean error 1.91% at 20 cells per radius (1.30% at 30)
+- A graded-index sphere focuses a 75 GHz plane wave to $|E_z/E_0|^2 = 9.9$ just inside its rear surface
 
-*Topics:* Maxwell's equations · wave propagation · electromagnetic fields · numerical electromagnetics · computational electrodynamics
+*Topics:* Maxwell's equations · Yee scheme and numerical dispersion · absorbing boundaries · plane-wave scattering
 
 </details>
 
 <details>
-<summary><b>3. Turbulence-CNN</b>: turbulence modelling with machine learning</summary>
+<summary><b>3. Turbulence-CNN</b>: turbulence super-resolution with machine learning</summary>
 
-A hybrid computational fluid dynamics and machine learning project focused on turbulence modeling.
+- 7.3M-parameter U-Net that reconstructs 128×128 velocity, pressure and vorticity from 4× block averages, with an exact divergence-free projection
+- Trained on DNS of forced and decaying 2-D turbulence, tested on unseen Re 320, 800 and 2000 and extrapolated to Re 4000
+- Vorticity error 8.4% / 10.1% (forced / decaying) against 24.1% / 27.0% for bicubic; decaying pressure error cut from 13.7% (first run) to 1.6%
+- A spectral loss recovers the fine-scale spectrum (spectral error nearly 4× lower) at the cost of 15–25% more pointwise error
 
-*Components:* Navier-Stokes solver · dataset generation pipeline · U-Net based neural networks · model training and evaluation framework
-
-*Topics:* computational fluid dynamics (CFD) · turbulence modeling · deep learning · scientific machine learning (SciML) · physics-informed data generation
+*Topics:* computational fluid dynamics · 2-D turbulence · scientific machine learning · super-resolution
 
 </details>
 
@@ -195,6 +199,7 @@ The C++ projects build with `make` in their own folders:
 ```bash
 make -C Ising check   # build the CPU and Wolff binaries, then compare with exact 4x4 results
 make -C FDTD all      # build every FDTD program
+make -C FDTD validate # cavity, CPML, Mie and GRIN checks, then the figures (about 10 min on 8 threads)
 ```
 
 > [!IMPORTANT]
