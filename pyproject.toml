@@ -33,6 +33,7 @@ optional = true
 
 [tool.pytest.ini_options]
 pythonpath = ["SSH-model", "Berry-phase", "nh-SSH", "non-Bloch", "Fourier-optics", "iSCAT", "Supercontinuum"]
+testpaths = ["SSH-model/tests", "Berry-phase/tests", "nh-SSH/tests", "non-Bloch/tests", "Fourier-optics/tests", "iSCAT/tests", "Supercontinuum/tests"]
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]

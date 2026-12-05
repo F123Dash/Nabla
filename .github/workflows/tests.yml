@@ -1,0 +1,40 @@
+name: tests
+
+on:
+  push:
+    branches: [master, main]
+  pull_request:
+    branches: [master, main]
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.13", "3.14"]
+    steps:
+      - uses: actions/checkout@v4
+      - run: pipx install poetry
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: poetry
+      # Without the optional ml group: no PyTorch download
+      - run: poetry install
+      - run: poetry run pytest -q
+
+  # CPU builds only. The CUDA Ising binary needs nvcc and an NVIDIA GPU, and
+  # `make -C FDTD validate` takes about 10 minutes on 8 threads, so neither runs here.
+  cpp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install numpy pandas
+      - run: make -C Ising check   # CPU and Wolff binaries vs exact 4x4 enumeration
+      - run: make -C FDTD cpp

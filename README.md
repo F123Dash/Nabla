@@ -2,6 +2,7 @@
 
 *Computational physics from first principles: ten projects, each with its own solver, tests and write-up.*
 
+[![tests](https://github.com/F123Dash/Physics_Projects/actions/workflows/tests.yml/badge.svg)](https://github.com/F123Dash/Physics_Projects/actions/workflows/tests.yml)
 [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue?style=flat)](LICENSE)
 [![Python 3.13+](https://img.shields.io/badge/python-3.13%2B-blue?style=flat)](pyproject.toml)
 [![C++17](https://img.shields.io/badge/C%2B%2B-17-blue?style=flat)](FDTD/Makefile)
