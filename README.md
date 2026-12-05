@@ -43,7 +43,7 @@ Each project checks its numbers against exact results or published benchmarks, a
 |---|---|---|---|---|---|
 | 1 | [Ising Model](Ising/README.md) | Statistical mechanics | 2-D Ising model on CPU (Metropolis, Wolff) and GPU (CUDA); $T_c$ and critical exponents by finite-size scaling | exact 4×4 enumeration, `make check` | [PDF](Ising/Ising.pdf) |
 | 2 | [FDTD](FDTD/README.md) | Computational electromagnetics | 1D, 2D and 3D Yee solvers; the 3-D engine has CPML and a TFSF plane-wave source | cavity modes, CPML and Mie validation, `make validate` | [PDF](FDTD/FDTD.pdf) |
-| 3 | [Turbulence-CNN](Turbulence-cnn/README.md) | Fluid dynamics, scientific ML | U-Net super-resolution of 2-D turbulence, tested on Reynolds numbers it never saw | 33 pytest tests | [PDF](Turbulence-cnn/Turbulence_CNN.pdf) |
+| 3 | [Turbulence-CNN](Turbulence-cnn/README.md) | Fluid dynamics, scientific ML | U-Net super-resolution of 2-D turbulence, tested on Reynolds numbers it never saw | 33 pytest tests (CPU torch, in CI) | [PDF](Turbulence-cnn/Turbulence_CNN.pdf) |
 | 4 | [SSH Model](SSH-model/README.md) | Topological band theory | Topology of the Su–Schrieffer–Heeger chain from scratch | 55 pytest tests | [PDF](SSH-model/SSH-model.pdf) |
 | 5 | [Berry Phase](Berry-phase/README.md) | Geometric phases | Geometric phases from a gauge-invariant discretisation, up to a non-Abelian holonomy | 87 pytest tests | [PDF](Berry-phase/Berry-phase.pdf) |
 | 6 | [Non-Hermitian SSH](nh-SSH/README.md) | Non-Hermitian physics | Biorthogonal bulk-boundary correspondence of Kunst *et al.*, PRL 2018 | 48 pytest tests | [PDF](nh-SSH/nh-SSH.pdf) |
