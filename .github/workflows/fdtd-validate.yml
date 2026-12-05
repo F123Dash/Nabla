@@ -1,0 +1,23 @@
+name: fdtd-validate
+
+# The full FDTD validation (cavity, CPML, Mie at three resolutions, GRIN, figures)
+# takes about 10 min on 8 threads, too long for every push.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 3 * * 0"   # Sundays 03:00 UTC
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      OMP_NUM_THREADS: 4
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install numpy pandas matplotlib
+      - run: make -C FDTD validate
