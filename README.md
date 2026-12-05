@@ -21,8 +21,7 @@
 <p align="center">
   <a href="#projects">Projects</a> •
   <a href="#quick-start">Quick start</a> •
-  <a href="#tools-and-methods">Tools</a> •
-  <a href="#roadmap">Roadmap</a>
+  <a href="#tools-and-methods">Tools</a>
 </p>
 
 ## Key findings
@@ -213,19 +212,6 @@ make -C FDTD validate # cavity, CPML, Mie and GRIN checks, then the figures (abo
 | Scientific computing | NumPy, SciPy and Matplotlib; mpmath (high-precision eigenvalue references); pytest (every quantitative claim is a test); LaTeX (project reports) |
 | Numerical methods | finite difference methods, Monte Carlo methods, numerical PDE solvers, FFT / spectral methods (angular spectrum, split-step, RK4IP), gauge-invariant discretisations (Wilson loops, lattice Chern numbers) |
 | Machine learning and GPU computing | PyTorch (U-Net training and batched GPU ODE integration), U-Net architectures, scientific machine learning |
-
-## Roadmap
-
-Planned projects:
-
-- [ ] Lattice Boltzmann methods
-- [ ] N-body simulations
-- [ ] Quantum mechanics solvers
-- [ ] Plasma physics simulations
-- [ ] General relativity numerics
-- [ ] Molecular dynamics
-- [ ] Finite element methods
-- [ ] Physics-informed neural networks (PINNs)
 
 ## Author
 
