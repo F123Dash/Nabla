@@ -3,7 +3,7 @@ name = "physics"
 version = "3.0.0"
 description = "Physics Simulations repo"
 authors = [
-    {name = "kevin",email = "kevingoswami86@gmail.com"}
+    {name = "kevin",email = "kevineatsapple@gmail.com"}
 ]
 license = "GPL-3.0"
 readme = "README.md"

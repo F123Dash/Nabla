@@ -213,9 +213,15 @@ make -C FDTD validate # cavity, CPML, Mie and GRIN checks, then the figures (abo
 | Numerical methods | finite difference methods, Monte Carlo methods, numerical PDE solvers, FFT / spectral methods (angular spectrum, split-step, RK4IP), gauge-invariant discretisations (Wilson loops, lattice Chern numbers) |
 | Machine learning and GPU computing | PyTorch (U-Net training and batched GPU ODE integration), U-Net architectures, scientific machine learning |
 
+## Cite this work
+
+If you use this code, please cite it with the metadata in [`CITATION.cff`](CITATION.cff); GitHub's "Cite this repository" button gives APA and BibTeX.
+
+<!-- TODO(kevin): add DOI badge after first Zenodo release -->
+
 ## Author
 
-Kevin ([@F123Dash](https://github.com/F123Dash)).
+Kevin <!-- TODO(kevin): surname --> ([@F123Dash](https://github.com/F123Dash)) · [LinkedIn](https://www.linkedin.com/in/incomparablekevin) <!-- TODO(kevin): add " · [CV](link)" -->
 
 ## License
 
