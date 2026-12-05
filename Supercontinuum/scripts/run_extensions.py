@@ -283,7 +283,8 @@ def main():
         data.update(compute(missing))
         print(f"  extensions {missing}: {time.perf_counter() - t:.1f} s")
         path.write_bytes(pickle.dumps(data))
-    bench = pickle.loads((RES / "checks.pkl").read_bytes())["run_benchmark"]
+    from run_checks import run_all as run_checks   # loads checks.pkl, or recomputes it (~3 min)
+    bench = run_checks(False)["run_benchmark"]
     photon = fig_photon(bench)
     summary = dict(photon=dict(photon=photon["value"]["photon"], energy=photon["value"]["energy"]))
     summary.update(fig_scaling(data["raman"], data["nls"], data["fission"]))

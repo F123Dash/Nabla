@@ -14,7 +14,7 @@ smoke:           ## reduced run of the whole pipeline into results/small (~1 min
 checks:          ## checks table + figures 1-5
 	cd scripts && $(PY) run_checks.py
 
-extensions:      ## extension studies + figures 6-9 (needs `make checks` first)
+extensions:      ## extension studies + figures 6-9 (recomputes the checks cache if missing)
 	cd scripts && $(PY) run_extensions.py
 
 all: checks extensions

@@ -37,7 +37,7 @@ poetry run python Supercontinuum/scripts/run_checks.py            # figures 1-5,
 poetry run python Supercontinuum/scripts/run_extensions.py        # figures 6-9, ~13 min
 ```
 
-The same targets are in the `Makefile` (`make test`, `make test-all`, `make smoke`, `make checks`, `make extensions`). Propagation results are cached in `results/*.pkl`; `--fresh` recomputes them, and `run_extensions.py --redo coherence` recomputes one study.
+The same targets are in the `Makefile` (`make test`, `make test-all`, `make smoke`, `make checks`, `make extensions`). Propagation results are cached in `results/*.pkl`. The caches are not in git: the first run of each script recomputes them (run times below), and `run_extensions.py` also rebuilds `checks.pkl` if it is missing. `--fresh` recomputes them, and `run_extensions.py --redo coherence` recomputes one study.
 
 <details>
 <summary>Runtimes and hardware</summary>
