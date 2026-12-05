@@ -25,6 +25,15 @@
   <a href="#roadmap">Roadmap</a>
 </p>
 
+## Key findings
+
+- **nh-SSH:** `numpy.linalg.eig` returns wrong eigenvalues for the non-reciprocal SSH chain above 75 sites, where LAPACK switches QR algorithm (checked against 60-digit mpmath). [→](nh-SSH/README.md#36-numerical-accuracy)
+- **Non-Bloch:** where the Bloch and non-Bloch winding numbers disagree, the Bloch winding is 1/2, not a wrong integer; the non-Bloch winding matches the open chain's edge states at all but 37 of 1001 points, each within 0.072 of a transition. [→](non-Bloch/README.md#33-bloch-vs-non-bloch-winding)
+- **Fourier optics:** with exact propagation a binary grating does not self-image at the Talbot distance (fidelity 0.866 at d = 10 µm), with a derived defect of 0.5137√(λ/d). [→](Fourier-optics/README.md#36-how-fast-a-binary-grating-approaches-perfect-self-imaging)
+- **Supercontinuum:** the simulated Raman self-frequency shift is 40% faster than Gordon's formula at T₀ = 30 fs (7% at 100 fs); photon number is conserved to 3.5×10⁻⁷ while energy falls 8.9%. [→](Supercontinuum/README.md#37-gordon-formula-and-soliton-order-scaling-extensions-e2-e3)
+- **iSCAT:** the glass–water reference reflection has no π shift (particles look dark because of the Gouy phase), and the height fringe period is 240 nm at NA 1.4, not λ/2n. [→](iSCAT/README.md#corrections-to-the-brief)
+- **Berry phase:** two non-Abelian tripod loops traversed in opposite order end in states with overlap 0.2523 (Abelian control: 1.000000000000). [→](Berry-phase/README.md#34-loop-order-non-abelian-holonomy)
+
 This repository is a growing archive of physics simulations, numerical solvers and data-driven models, built from first principles. Together the projects cover statistical mechanics, computational electromagnetics, fluid dynamics and scientific machine learning. They also cover topological and non-Hermitian band theory, geometric phases and gauge fields, Fourier and interferometric optics, and nonlinear fibre optics.
 
 Each project checks its numbers against exact results or published benchmarks, and most record every quantitative claim as a pytest test. The aims are physical correctness, mathematical rigour, reproducible simulations, high-performance implementations and open scientific computing.
