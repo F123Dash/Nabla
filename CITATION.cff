@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
-title: "Physics Projects"
+title: "Nabla"
 authors:
   - given-names: Kevin
     # TODO(kevin): surname (add as family-names)
     email: kevineatsapple@gmail.com
-repository-code: "https://github.com/F123Dash/Physics_Projects"
-url: "https://github.com/F123Dash/Physics_Projects"
+repository-code: "https://github.com/F123Dash/Nabla"
+url: "https://github.com/F123Dash/Nabla"
 license: GPL-3.0
 version: 3.0.0
 date-released: "2026-12-05"

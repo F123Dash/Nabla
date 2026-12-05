@@ -1,7 +1,7 @@
 [project]
-name = "physics"
+name = "nabla"
 version = "3.0.0"
-description = "Physics Simulations repo"
+description = "Computational physics from first principles: ten projects, each with its own solver, tests and write-up"
 authors = [
     {name = "kevin",email = "kevineatsapple@gmail.com"}
 ]
