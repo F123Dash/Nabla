@@ -26,10 +26,10 @@ A femtosecond pulse launched into the anomalous-dispersion region of a photonic 
 
 ## Quick start
 
-`supercontinuum` is installed as part of the repository's Poetry environment, and pytest is in the `dev` group.
+`supercontinuum` is installed as part of the repository's Poetry environment, and pytest is in the `dev` group. PyTorch (for the batched GPU solver, §2.3) is in the optional `ml` group; without it the serial solver is used.
 
 ```bash
-poetry install                                                    # from the repository root
+poetry install                                                    # from the repository root; add --with ml for PyTorch
 poetry run pytest -m "not slow" Supercontinuum/tests              # ~35 s
 poetry run pytest Supercontinuum/tests                            # + benchmark, photon number, convergence
 poetry run python Supercontinuum/scripts/run_checks.py --small    # reduced pipeline into results/small/, ~50 s

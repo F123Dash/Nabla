@@ -165,12 +165,13 @@ A hybrid computational fluid dynamics and machine learning project focused on tu
 
 ## Quick start
 
-Clone the repository and install every Python dependency with Poetry:
+Clone the repository and install the Python dependencies with Poetry:
 
 ```bash
 git clone https://github.com/F123Dash/Physics_Projects.git
 cd Physics_Projects
-poetry install
+poetry install            # everything except PyTorch
+poetry install --with ml  # adds PyTorch, for Turbulence-CNN and the batched GPU solver in Supercontinuum
 ```
 
 Run any Python project's tests from the repository root, for example:

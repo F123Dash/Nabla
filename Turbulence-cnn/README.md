@@ -21,10 +21,10 @@ The same pipeline also handles a second, laminar flow, the **lid-driven cavity**
 
 ## Quick start
 
-The project runs in the repository's Poetry environment; the root `pyproject.toml` lists its dependencies.
+The project runs in the repository's Poetry environment; the root `pyproject.toml` lists its dependencies. PyTorch is in the optional `ml` group.
 
 ```bash
-poetry install                       # from the repository root
+poetry install --with ml             # from the repository root
 cd Turbulence-cnn
 poetry run python -m pytest tests    # ~5 s, no data needed
 ```
